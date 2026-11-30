@@ -104,6 +104,34 @@ body, html {
     text-align: justify;
 }
 
+/*Google Drive video: centered on its own row below the two reels*/
+.driveItem {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+/*card styling matches the Instagram embeds*/
+.driveVideo {
+    background: #FFF;
+    border-radius: 3px;
+    box-shadow: 0 0 1px 0 rgba(0,0,0,0.5), 0 1px 10px 0 rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.driveVideo iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16; /*vertical video*/
+    border: 0;
+}
+
+.gallery .driveItem p {
+    text-align: center;
+    padding-top: 15px;
+}
+
 
 
 /*this is the footer styling*/
@@ -156,6 +184,7 @@ body, html {
         font-size: 3vw;
     }
     .gallery .descriptions, .gallery{
+        grid-template-columns: 1fr; /*stack videos in one column on phones*/
         font-size: 3vw;
         width: 100%;
         margin: auto;
